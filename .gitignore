@@ -1,0 +1,9 @@
+build/
+libs/
+publish/
+*.class
+*.log
+.DS_Store
+.idea/
+.vscode/
+__pycache__/

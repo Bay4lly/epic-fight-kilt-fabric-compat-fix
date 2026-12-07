@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.bay4lly.epicfightkiltcompat.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ParlamaDuzeltici"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

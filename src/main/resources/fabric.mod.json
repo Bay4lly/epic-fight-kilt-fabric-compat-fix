@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "epicfight_kilt_compat",
+  "version": "1.0.0",
+  "name": "Epic Fight Kilt Compat Fix",
+  "description": "Lets you run Epic Fight on Fabric 1.20.1 with Kilt without crashing.",
+  "authors": [
+    "Bay4lly"
+  ],
+  "icon": "assets/epicfight_kilt_compat/icon.png",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.bay4lly.epicfightkiltcompat.AnaMod"
+    ],
+    "mixinsquared": [
+      "io.bay4lly.epicfightkiltcompat.BozukMixinIptalci"
+    ]
+  },
+  "mixins": [
+    "epicfight_kilt_compat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "kilt": "*"
+  }
+}
